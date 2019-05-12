@@ -1,5 +1,5 @@
 # Debian (Armbian)
-You need to create the file ̀/etc/init.d/musicales` containing:
+You need to create the file `/etc/init.d/musicales` containing:
 ```bash
 #!/bin/sh
 
